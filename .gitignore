@@ -1,3 +1,6 @@
 profiles/*.yml
 models/*.task
 __pycache__/
+
+# Personal work notes, not part of the repository
+STATUS.md
